@@ -1,0 +1,7 @@
+myenv
+__pycache__
+notes.txt
+models/best.pt
+models/last.pt
+stubs/camera_movement_stub.pkl
+stubs/track_stubs.pkl
